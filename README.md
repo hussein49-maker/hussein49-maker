@@ -67,14 +67,11 @@
 
 <div align="center">
 
-![Hussein's GitHub Stats](https://github-readme-stats.vercel.app/api?username=hussein49-maker&show_icons=true&theme=radical&hide_border=true)
+![Hussein's GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=hussein49-maker&show_icons=true&theme=radical&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hussein49-maker&layout=compact&theme=radical&hide_border=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=hussein49-maker&theme=radical&hide_border=true)
+![Top Languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=hussein49-maker&layout=compact&theme=radical&hide_border=true)
 
 </div>
-
 ---
 
 <div align="center">
