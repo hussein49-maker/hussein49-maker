@@ -62,7 +62,6 @@
 | [🔥 socket-chat-app](https://github.com/hussein49-maker/socket-chat-app) | Real-time end-to-end encrypted chat app built with Python WebSockets, featuring dynamic key rotation and automatic memory wiping |
 
 ---
-
 ### 📊 GitHub Stats
 
 <div align="center">
@@ -70,6 +69,8 @@
 ![Hussein's GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=hussein49-maker&show_icons=true&theme=radical&hide_border=true)
 
 ![Top Languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=hussein49-maker&layout=compact&theme=radical&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=hussein49-maker&theme=radical&hide_border=true)
 
 </div>
 ---
